@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Tunnels",
+  "version": "1.0.0",
+  "palette": [
+    { "title": "Close All Tunnels", "command": "tunnels.close-all", "group": "Tunnels", "words": "ssh database port" }
+  ]
+}
